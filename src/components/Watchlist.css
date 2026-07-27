@@ -1,0 +1,767 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+
+*{
+    box-sizing:border-box;
+}
+
+
+.watchlist{
+
+    min-height:100vh;
+
+    background:#090909;
+
+    color:white;
+
+    padding:35px;
+
+    font-family:'Manrope',sans-serif;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+.watchlist::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    background:#1DB954;
+
+    border-radius:50%;
+
+    filter:blur(200px);
+
+    opacity:.08;
+
+    top:-250px;
+
+    right:-200px;
+
+}
+
+
+
+.watchlist h1{
+
+    text-align:center;
+
+    font-size:3rem;
+
+    font-weight:800;
+
+    letter-spacing:-2px;
+
+    margin:20px 0 40px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+
+
+
+/* =====================
+      BOTONES
+===================== */
+
+
+button{
+
+    background:#111;
+
+    color:white;
+
+    border:1px solid #333;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+    transition:.25s;
+
+}
+
+
+
+button:hover{
+
+    border-color:#1DB954;
+
+    background:#161616;
+
+}
+
+
+
+
+
+/* =====================
+        CABECERA
+===================== */
+
+
+.top-bar{
+
+    height:70px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+
+.right-buttons{
+
+    position:absolute;
+
+    right:0;
+
+    top:0;
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+
+
+
+
+.add-button{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    font-size:2.5rem;
+
+    font-weight:300;
+
+    background:#1DB954;
+
+    color:black;
+
+    border:none;
+
+}
+
+
+
+.add-button:hover{
+
+    background:#1ed760;
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+
+
+
+.order-button,
+.dice-button,
+.calendar-button,
+.search-button{
+
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    padding:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:1.2rem;
+
+    background:#111;
+
+}
+
+
+
+.order-button{
+
+    flex-direction:column;
+
+    font-size:.85rem;
+
+    line-height:9px;
+
+}
+
+
+
+
+
+
+
+/* =====================
+        FORMULARIO
+===================== */
+
+
+.album-form{
+
+
+    position:relative;
+
+    z-index:2;
+
+    background:#111;
+
+    border:1px solid #222;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.album-form input,
+.filter{
+
+
+    background:#090909;
+
+    color:white;
+
+    border:1px solid #333;
+
+    border-radius:12px;
+
+    padding:14px;
+
+    font-size:1rem;
+
+}
+
+
+
+.album-form input:focus,
+.filter:focus{
+
+    outline:none;
+
+    border-color:#1DB954;
+
+}
+
+
+
+.album-form button{
+
+    padding:13px;
+
+    border-radius:12px;
+
+}
+
+
+
+
+
+
+
+/* GUARDAR */
+
+
+.save-button{
+
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    background:#1976d2;
+
+    border:none;
+
+    font-size:1.3rem;
+
+}
+
+
+
+.save-button:hover{
+
+    background:#2196f3;
+
+}
+
+
+
+
+
+
+
+/* =====================
+          LISTA
+===================== */
+
+
+.album-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+
+
+
+
+
+.album-card{
+
+
+    min-height:55px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    background:#111;
+
+    border:1px solid #222;
+
+    border-radius:14px;
+
+    padding:10px 12px;
+
+}
+
+
+
+.album-card:hover{
+
+    background:#151515;
+
+    border-color:#333;
+
+}
+
+
+
+
+
+
+
+.album-name{
+
+    flex:1;
+
+    overflow:hidden;
+
+}
+
+
+
+.album-name h2{
+
+
+    margin:0;
+
+    font-family:'Manrope',sans-serif;
+
+    font-size:1.05rem;
+
+    font-weight:800;
+
+    text-align:left;
+
+    letter-spacing:-.3px;
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+
+}
+
+
+
+
+
+
+
+/* ACCIONES */
+
+
+.album-actions{
+
+
+    display:flex;
+
+    gap:10px;
+
+    margin-left:15px;
+
+}
+
+
+
+.album-actions button{
+
+
+    width:36px;
+
+    height:36px;
+
+    border-radius:50%;
+
+    padding:0;
+
+    border:none;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+.info-button{
+
+    background:#1976d2;
+
+}
+
+
+
+.edit-button{
+
+    background:#2e9d46;
+
+}
+
+
+
+.delete-button{
+
+    background:#c62828;
+
+}
+
+
+
+.album-actions button:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+
+
+
+
+
+/* =====================
+        INFORMACION
+===================== */
+
+
+.info{
+
+
+    position:absolute;
+
+    right:0;
+
+    top:55px;
+
+    width:240px;
+
+    background:#111;
+
+    border:1px solid #333;
+
+    border-radius:15px;
+
+    padding:18px;
+
+    z-index:20;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.5);
+
+}
+
+
+
+.info p{
+
+    margin:8px 0;
+
+    color:#ddd;
+
+}
+
+
+
+
+
+
+
+/* =====================
+       RANDOM
+===================== */
+
+
+.random-overlay{
+
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.85);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:1000;
+
+}
+
+
+
+.random-panel{
+
+
+    background:#111;
+
+    border:1px solid #333;
+
+    border-radius:25px;
+
+    width:420px;
+
+    padding:45px;
+
+    text-align:center;
+
+    position:relative;
+
+}
+
+
+
+.close-random{
+
+
+    position:absolute;
+
+    right:15px;
+
+    top:15px;
+
+    width:35px;
+
+    height:35px;
+
+    border-radius:50%;
+
+}
+
+
+
+
+
+.album-random{
+
+
+    min-height:90px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:2rem;
+
+    font-weight:800;
+
+    margin:30px 0;
+
+}
+
+
+
+.rolling{
+
+    animation:shake .08s infinite;
+
+}
+
+
+
+@keyframes shake{
+
+
+    0%{
+
+        transform:translateY(-4px);
+
+    }
+
+
+    50%{
+
+        transform:translateY(4px);
+
+    }
+
+
+    100%{
+
+        transform:translateY(-4px);
+
+    }
+
+}
+
+
+
+.random-result{
+
+    border-top:1px solid #333;
+
+    padding-top:20px;
+
+}
+
+
+
+.random-result h3{
+
+    font-size:1.5rem;
+
+}
+
+
+
+
+
+
+
+@media(max-width:700px){
+
+
+    .watchlist{
+
+        padding:20px;
+
+    }
+
+
+
+    .watchlist h1{
+
+        font-size:2.3rem;
+
+    }
+
+
+
+    .right-buttons{
+
+        gap:5px;
+
+    }
+
+
+
+    .order-button,
+    .dice-button,
+    .calendar-button,
+    .search-button{
+
+        width:40px;
+
+        height:40px;
+
+    }
+
+
+
+    .random-panel{
+
+        width:85%;
+
+        padding:30px;
+
+    }
+
+
+}

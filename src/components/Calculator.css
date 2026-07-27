@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+
+*{
+    box-sizing:border-box;
+}
+
+
+.calculator{
+
+    min-height:100vh;
+
+    background:#090909;
+
+    color:white;
+
+    padding:15px;
+
+    font-family:'Manrope',sans-serif;
+
+}
+
+
+
+/* BOTONES */
+
+.calculator button{
+
+    background:#111;
+
+    color:white;
+
+    border:1px solid #333;
+
+    border-radius:10px;
+
+    padding:7px 15px;
+
+    font-size:.8rem;
+
+    cursor:pointer;
+
+    margin-right:6px;
+
+    transition:.25s;
+
+}
+
+
+.calculator button:hover{
+
+    border-color:#1DB954;
+
+    background:#151515;
+
+}
+
+
+
+/* TITULO */
+
+.calculator h1{
+
+    text-align:center;
+
+    font-size:1.9rem;
+
+    font-weight:800;
+
+    margin:15px 0;
+
+}
+
+
+
+
+
+/* SLIDERS */
+
+.slider{
+
+    background:#111;
+
+    border:1px solid #222;
+
+    border-radius:12px;
+
+    padding:10px 14px;
+
+    margin-bottom:6px;
+
+}
+
+
+
+.slider label{
+
+    display:block;
+
+    font-size:.8rem;
+
+    margin-bottom:6px;
+
+}
+
+
+
+
+
+input[type="range"]{
+
+    width:82%;
+
+    height:5px;
+
+    appearance:none;
+
+    background:#333;
+
+    border-radius:20px;
+
+    display:block;
+
+    margin:auto;
+
+}
+
+
+
+/* BOLA VERDE */
+
+input[type="range"]::-webkit-slider-thumb{
+
+    appearance:none;
+
+    width:24px;
+
+    height:24px;
+
+    border-radius:50%;
+
+    background:#1DB954;
+
+    cursor:pointer;
+
+}
+
+
+
+input[type="range"]::-moz-range-thumb{
+
+    width:24px;
+
+    height:24px;
+
+    border-radius:50%;
+
+    background:#1DB954;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+/* ESPECIAL */
+
+.special{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:#111;
+
+    border:1px solid #222;
+
+    border-radius:12px;
+
+    padding:10px;
+
+    margin:10px 0;
+
+    font-size:.9rem;
+
+}
+
+
+
+.special input{
+
+    width:16px;
+
+    height:16px;
+
+    accent-color:#1DB954;
+
+}
+
+
+
+
+
+/* CALCULAR */
+
+.calculator button:last-of-type{
+
+    width:100%;
+
+    background:#1DB954;
+
+    color:black;
+
+    border:none;
+
+    font-weight:700;
+
+    font-size:.9rem;
+
+    padding:10px;
+
+    margin-top:8px;
+
+}
+
+
+
+
+
+
+
+/* RESULTADO */
+
+.result{
+
+    margin-top:10px;
+
+    background:#111;
+
+    border:1px solid #222;
+
+    border-radius:15px;
+
+    padding:10px;
+
+    text-align:center;
+
+}
+
+
+
+.result h2{
+
+    font-size:.9rem;
+
+    margin:0;
+
+}
+
+
+
+.result h1{
+
+    font-size:1.5rem;
+
+    margin:3px 0 5px;
+
+    background:linear-gradient(
+        90deg,
+        white,
+        #1DB954
+    );
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+
+
+.result p{
+
+    color:#aaa;
+
+    margin:2px;
+
+    font-size:.75rem;
+
+}
